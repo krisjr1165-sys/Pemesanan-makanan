@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK PINTAR INVENTARIS SEKOLAH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">📦</div>
+        <div>
+            <h1>SMK PINTAR</h1>
+            <p>INVENTARIS SEKOLAH</p>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Inventaris Sekolah</h2>
+        <p>Pilih barang yang ingin dipesan dan masukkan ke keranjang.</p>
+    </section>
+
+    <main>
+        <section class="produk-section">
+            <h2>📋 Daftar Inventaris</h2>
+
+            <div class="produk-container" id="produkContainer">
+                <!-- Produk dibuat otomatis oleh JavaScript -->
+            </div>
+        </section>
+
+        <aside class="keranjang">
+            <h2>🛒 Keranjang</h2>
+
+            <div id="keranjangList">
+                <p class="kosong">Keranjang masih kosong.</p>
+            </div>
+
+            <div class="total">
+                <span>Total Pesanan</span>
+                <strong id="totalHarga">Rp0</strong>
+            </div>
+
+            <div class="form-pesan">
+                <h3>📝 Data Pemesan</h3>
+
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" placeholder="Masukkan nama">
+
+                <label for="kelas">Kelas</label>
+                <input type="text" id="kelas" placeholder="Contoh: XI RPL 1">
+
+                <button class="btn-pesan" onclick="pesanSekarang()">
+                    PESAN SEKARANG
+                </button>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 SMK PINTAR INVENTARIS SEKOLAH</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
